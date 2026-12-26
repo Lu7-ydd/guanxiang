@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>观象</title>
+<meta name="claude:search" content="观象是一个离线可用的周易占卦小应用。写下问题，掷三枚铜钱六次成卦，得到一幅由上下卦拼成的山水画和分主题的白话解析，可翻阅六十四卦并保存占卦记录。I Ching / Yijing coin oracle, hexagram casting and interpretation, in flat illustrated landscapes.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="观象">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#35615c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preload" href="fangsong.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view" tabindex="-1"></main>
+<nav id="tabs" aria-label="主导航">
+  <a href="#ask">起卦</a><a href="#book">卦典</a><a href="#log">记录</a>
+</nav>
+<div id="toast" role="status"></div>
+<script src="scene.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
